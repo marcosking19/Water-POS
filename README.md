@@ -1,17 +1,16 @@
 
-# Blue POS
+# water POS
 
-**Blue POS** es una aplicación de escritorio para la **gestión de gastos, productos y ventas**
-para los **puntos de ventas en Cuba**. Permite realizar **reportes** de ventas y gastos a varias
-escalas temporales, así como mostrar **estadísticas** de forma gráfica. Blue POS se creó
+**Water POS** es una aplicación de escritorio para la **gestión de gastos, productos y ventas**
+para los **puntos de ventas**. Permite realizar **reportes** de ventas y gastos a varias
+escalas temporales, así como mostrar **estadísticas** de forma gráfica. Water POS se creó
 con el fin de ayudar a crecer y optimizar a los pequeños negocios de Cuba. Este software
 será **gratis por siempre**.
 
-# Funcionalidades de Blue POS
+# Funcionalidades de Water POS
 
 ## Gestión de productos
-
-Blue POS permite gestionar los productos existentes en el inventario. Deja crear productos
+Water POS permite gestionar los productos existentes en el inventario. Deja crear productos
 con su **precio de costo** y **su precio de venta por unidad**. Además, los productos se pueden crear
 con un **nombre** y una **descripción**, para ayudar a diferenciarlos de otros productos y a
 describirlos con mayor exactitud. Los productos también se insertan con el atributo de **cantidad disponible**,
@@ -83,13 +82,6 @@ puntos del gráfico se mostrará un resumen de las operaciones realizadas. Los g
 el **crecimiento** o **decrecimiento** del negocio. Además permite observar el impacto del las decisiones tomadas en el
 negocio a lo largo del tiempo.
 
-# Contribuir
-
-Si deseas contribuir al proyecto puedes dar sugerencias y avisar de errores escribiendo a
-**<a href="mailto:blueposapp@gmail.com">blueposapp@gmail.com</a>**,
-o realizando **donaciones** al número de teléfono **+53 55023808**. También puedes correr la voz sobre este proyecto en
-tus redes sociales, para que más personas se beneficien.
-
 ## Si eres desarrollador
 
 Si eres desarrolador puedes crear issues con problemas que hayas encontrado, o puedes abrir PR para arreglar errores
@@ -98,7 +90,7 @@ o para añadir otras funciones al programa.
 ### Ejecutar la app
 
 Esta app es multiplataforma. Ha sido probada en Windows y Linux. Para ejecutar la app sólo es necesario tener instalada
-la versión de **Python** **3.7.4** o superior. Antes de ejecutar por primera vez Blue POS es recomendable actualizar la versión de **pip**:
+la versión de **Python** **3.7.4** o superior. Antes de ejecutar por primera vez Water POS es recomendable actualizar la versión de **pip**:
 
 ```
 #Para Windows
